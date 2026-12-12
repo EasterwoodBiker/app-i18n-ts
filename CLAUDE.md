@@ -13,4 +13,5 @@ in `README.md` (Dutch, on purpose).
   goes through `isLocale`, so a forged value falls back instead of being used.
 - **Adding a language** = add it to `LOCALES`, `LOCALE_NAMES`, `INTL_TAG` and `common`; then every
   app's `tsc` lists the catalogs that still need it.
-- Consumers: Laadsessies (the example to copy) and Stroomschema.
+- Consumers: Erwin's own apps, as a git submodule in `vendor/`; Laadsessies is the example to copy.
+  This repo is public so that their CI can fetch it without a key: keep names, hosts and secrets out.
