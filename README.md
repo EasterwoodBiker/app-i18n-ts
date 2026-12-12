@@ -1,9 +1,15 @@
+---
+summary: app-i18n-ts, the shared language layer (English, Dutch, German) for the own TypeScript apps - imports, submodule setup and catalogs.
+status: current
+reviewed: 2026-12-12
+---
+
 # app-i18n-ts
 
-Meertaligheid voor Erwins eigen TypeScript-apps: **Engels (bron en terugval), Nederlands en Duits**,
-voor de React-frontend en de Fastify-backend. Geen externe i18n-bibliotheek: getypeerde catalogi,
-zodat `tsc` een ontbrekende vertaling meldt. De afspraken staan in `~/SourceCode/CLAUDE.md`
-("Languages in own apps").
+> Meertaligheid voor Erwins eigen TypeScript-apps: **Engels (bron en terugval), Nederlands en Duits**,
+> voor de React-frontend en de Fastify-backend. Geen externe i18n-bibliotheek: getypeerde catalogi,
+> zodat `tsc` een ontbrekende vertaling meldt. De afspraken staan in `~/SourceCode/CLAUDE.md`
+> ("Languages in own apps").
 
 ## Wat erin zit
 
