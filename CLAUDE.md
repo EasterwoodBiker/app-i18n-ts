@@ -13,4 +13,4 @@ in `README.md` (Dutch, on purpose).
   goes through `isLocale`, so a forged value falls back instead of being used.
 - **Adding a language** = add it to `LOCALES`, `LOCALE_NAMES`, `INTL_TAG` and `common`; then every
   app's `tsc` lists the catalogs that still need it.
-- Consumers: Laadsessies (pilot, 2026-12-12).
+- Consumers: Laadsessies (pilot, 2026-12-12), Stroomschema (2026-12-12).
